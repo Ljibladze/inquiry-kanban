@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8fafc;
+  --foreground: #171717;
+
+  /* Kanban Phase Colors */
+  --phase-new: #f1f5f9;
+  --phase-sent: #dbeafe;
+  --phase-offers: #e0e7ff;
+  --phase-completed: #d1fae5;
+
+  /* High-value indicator */
+  --high-value: #fbbf24;
+  --high-value-bg: #fef3c7;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  /* Custom Phase Colors */
+  --color-phase-new: var(--phase-new);
+  --color-phase-sent: var(--phase-sent);
+  --color-phase-offers: var(--phase-offers);
+  --color-phase-completed: var(--phase-completed);
+
+  /* High-value Colors */
+  --color-high-value: var(--high-value);
+  --color-high-value-bg: var(--high-value-bg);
+
+  /* Custom Breakpoints */
+  --breakpoint-tablet: 768px;
+  --breakpoint-desktop: 1024px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+
+    --phase-new: #1e293b;
+    --phase-sent: #1e3a8a;
+    --phase-offers: #312e81;
+    --phase-completed: #064e3b;
+
+    --high-value: #f59e0b;
+    --high-value-bg: #78350f;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
